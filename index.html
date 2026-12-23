@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17478f" />
+    <meta name="description" content="Rajab Ali ki shahi salgirah ka ek pyara sa qissa." />
+    <title>Janam Din Mubarak Rajab Ali!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader-crown">♛</div>
+      <p>Choti si magic tayyar ho rahi hai...</p>
+    </div>
+
+    <div class="sky-decor" aria-hidden="true">
+      <span class="star star-1">✦</span><span class="star star-2">★</span>
+      <span class="star star-3">✦</span><span class="star star-4">★</span>
+      <span class="balloon balloon-1"></span><span class="balloon balloon-2"></span>
+      <span class="balloon balloon-3"></span>
+      <span class="cloud cloud-1"></span><span class="cloud cloud-2"></span>
+    </div>
+
+    <header class="topbar" id="topbar">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Rajab Ali ke birthday ka safha">
+          <span class="brand-crown">♛</span>
+          <span id="navName">Rajab Ali</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a class="active" href="#home">Ibtida</a>
+          <a href="#memories">Yaadein</a>
+          <a href="#message">Rajab Ka Khat</a>
+          <a href="#cake">Umar Aur Cake</a>
+          <a href="#wishes">Duayein</a>
+          <a href="#mama-letter">Mama Ke Liye</a>
+        </div>
+        <div class="music-player" id="musicPlayer">
+          <button class="music-toggle" id="musicToggle" type="button" aria-label="Music play karein" aria-pressed="false">♫</button>
+          <input id="volumeControl" type="range" min="0" max="1" step="0.05" value="0.5" aria-label="Music ki awaaz" />
+          <audio id="birthdayAudio" loop preload="none"></audio>
+        </div>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menu kholo">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero page-screen" id="home" aria-labelledby="welcomeTitle">
+        <div class="hero-glow"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span>✦</span> Ek Shahi Salgirah Ka Jashn <span>✦</span></p>
+            <h1 id="welcomeTitle"><span>Janam Din Mubarak,</span> Rajab Ali!</h1>
+            <p class="hero-subtitle">Allah Tumhari Duniya Hamesha Khushiyon Se Bhari Rakhe! 💙</p>
+          </div>
+          <div class="hero-portrait reveal" id="heroPortrait">
+            <div class="portrait-crown" aria-hidden="true">♛</div>
+            <div class="portrait-frame">
+              <div class="portrait-placeholder" id="heroPhoto">
+                <span class="placeholder-icon">👑</span>
+                <p>Rajab Ali ki tasveer yahan lagayein</p>
+              </div>
+            </div>
+            <div class="portrait-name">
+              <span>Aaj ka sitara</span>
+              <strong id="babyName">Rajab Ali</strong>
+            </div>
+            <div class="teddy teddy-hero" aria-hidden="true">🧸</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section memories page-screen" id="memories" aria-labelledby="memoriesTitle">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="kicker">Ek pyara sa album</p>
+            <h2 id="memoriesTitle">Rajab Ali Ki Pyari Yaadein <span>💙</span></h2>
+            <p>Choti Choti Khushiyan, Zindagi Bhar Ki Yaadein!</p>
+          </div>
+          <div class="gallery" id="gallery" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section message-section page-screen" id="message" aria-labelledby="messageTitle">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="kicker">Dil se likha gaya ek khat</p>
+            <h2 id="messageTitle">Rajab Ali Ke Liye Ek Pyara Sa Khat 💌</h2>
+          </div>
+          <article class="message-card reveal letter-card" id="messageCard">
+            <span class="card-star star-a">✦</span><span class="card-heart heart-a">♥</span>
+            <span class="card-star star-b">★</span><span class="card-heart heart-b">♥</span>
+            <span class="card-crown" aria-hidden="true">♛</span>
+            <div class="message-card-inner">
+              <div class="message-badge">DIL SE, RAJAB KE NAAM</div>
+              <div class="message-content" id="personalMessage"></div>
+            </div>
+            <div class="teddy message-teddy" aria-hidden="true">🧸</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section age-cake page-screen" id="cake" aria-labelledby="ageTitle">
+        <div class="container cake-layout">
+          <div class="age-card reveal">
+            <p class="kicker">Chota sa sitara, dher saare khwab</p>
+            <h2 id="ageTitle">Rajab Ali - 1 Saal Ka</h2>
+            <div class="age-number"><strong id="babyAge">1</strong><span id="ageUnit">Saal<br />Ka</span></div>
+            <p class="age-caption">Aaj ka din hai bohat khaas!</p>
+          </div>
+
+          <div class="cake-stage reveal">
+            <div class="cake" id="cakeArt" aria-label="Rajab Ali ke liye shahi salgirah ka cake">
+              <img class="cake-image" src="./images/rajab-ali-cake.svg" alt="Rajab Ali ke liye neelay aur safed rang ka do manzila shahi cake" />
+              <div class="cake-topper" aria-label="Rajab Ali ke naam ka cake topper">
+                <span aria-hidden="true">♛</span>
+                <strong id="cakeTopperName">Rajab Ali</strong>
+              </div>
+              <div class="candles" id="candles">
+                <span class="candle"><i></i></span>
+                <span class="candle"><i></i></span>
+                <span class="candle"><i></i></span>
+              </div>
+            </div>
+            <div class="cake-buttons">
+              <button class="primary-button" id="wishButton" type="button">Dua Mango! <span>✨</span></button>
+              <button class="icon-button" id="candleToggle" type="button" aria-pressed="true" aria-label="Mombattiyan bujha dein" title="Mombattiyan bujha dein">🔥</button>
+            </div>
+            <p class="wish-message" id="wishMessage" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wishes page-screen" id="wishes" aria-labelledby="wishesTitle">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="kicker">Dil se nikli pyari duayein</p>
+            <h2 id="wishesTitle">Rajab Ali Ke Liye Pyari Duayein! <span>💙</span></h2>
+          </div>
+          <div class="wish-grid" id="wishGrid"></div>
+          <div class="final-greeting reveal" id="finalGreeting">
+            <span class="final-crown">♛</span>
+            <p>Janam Din Mubarak Ho</p>
+            <h2>Rajab Ali!</h2>
+            <span class="final-hearts">💙 ✦ 👑 ✦ 💙</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section mama-letter-page page-screen" id="mama-letter" aria-labelledby="mamaLetterTitle">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="kicker">Apni sabse pyari dost ke naam</p>
+            <h2 id="mamaLetterTitle">Rajab Ki Mama Ke Liye 💕</h2>
+          </div>
+          <div class="mama-envelope reveal">
+            <article class="mama-letter-card">
+              <span class="letter-decoration letter-decoration-one" aria-hidden="true">✦</span>
+              <span class="letter-decoration letter-decoration-two" aria-hidden="true">♡</span>
+              <span class="letter-decoration letter-flower" aria-hidden="true">✿</span>
+              <div class="mama-letter-content" id="mamaMessage"></div>
+              <span class="teddy mama-teddy" aria-hidden="true">🧸</span>
+            </article>
+            <div class="envelope-base" aria-hidden="true"></div>
+            <div class="envelope-flap" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Rajab Ali ki tasveer dekhne ka parda" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Tasveer band karein">×</button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Pichli tasveer">‹</button>
+      <div class="lightbox-content" id="lightboxContent"></div>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Agli tasveer">›</button>
+    </div>
+
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
